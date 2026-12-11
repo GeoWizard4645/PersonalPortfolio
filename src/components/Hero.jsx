@@ -36,6 +36,7 @@ export default function Hero() {
         </h1>
 
         <div className="hero__sub">
+          {/* Keep the grade in sync with the résumé and page metadata. */}
           <p className="hero__lede">
             11th-grade student, 4.00 GPA. COO of <em>FitFo</em>, co-founder of <em>Debate101</em>, varsity debater, self-taught engineer, saxophonist, DJ. I move between fields on purpose, and I'm looking for a real summer engineering role to ship in.
           </p>
