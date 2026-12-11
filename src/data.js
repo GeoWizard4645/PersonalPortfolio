@@ -10,9 +10,9 @@ const PORTFOLIO_DATA = {
       "",
     ],
     stats: [
-      { num: "4.00", unit: "GPA UW", label: "Academic standing: straight A's, AP CS + AP Euro" },
+      { num: "4.00", unit: "GPA UW", label: "Academic standing: straight A's, 6 APs so far" },
       { num: "15K", unit: "+ reads", label: "Journalism and essays published on Medium" },
-      { num: "5", unit: "ventures", label: "FitFo, Debate101, Solarflare, Math Monkey, Barky Bites" },
+      { num: "7", unit: "ventures", label: "FitFo, Debate101, Solarflare, Math Monkey, Barky Bites, Caduceus, DJing" },
       { num: "Q-finals", unit: "", label: "Woodward National Debate Tournament, Atlanta" },
     ],
   },
@@ -30,7 +30,7 @@ const PORTFOLIO_DATA = {
             place: "Scarsdale, NY",
             title: "High School Diploma, Expected '28",
             blurb:
-              "Straight A's. Honors in Math, English, and Latin. Enrolled in AP Computer Science and AP European History.",
+              "Straight A's. Honors in Math, English, and Latin. 6 APs so far. 1550 SAT.",
           },
           {
             period: "Graduate",
