@@ -59,6 +59,18 @@ const PORTFOLIO_DATA = {
             ],
           },
           {
+            period: "Jun 2026 to Aug 2026",
+            org: "Town of Greenburgh, NY",
+            place: "Intern",
+            title: "Urban Planning & Municipal Innovation Intern",
+            bullets: [
+              "Served in the Department of Community Development and Conservation under Commissioner Garrett Duquesne, AICP.",
+              "Led regulatory research and policy drafting for emerging data center infrastructure: delivered a formal 12-month zoning moratorium framework and future regulatory recommendations to the Town Board.",
+              "Deployed custom agentic AI systems to audit legacy town code and recommend modernization.",
+              "Analyzed the capital budgeting and lifecycle of a high-profile local historic project, covering ADA compliance, historic preservation, parking logistics, and integration into a residential neighborhood.",
+            ],
+          },
+          {
             period: "Jan 2026 to Present",
             org: "debate101.org",
             place: "Co-Founder",
